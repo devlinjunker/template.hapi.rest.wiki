@@ -10,11 +10,11 @@ This retrieves the following markdown files (defined in `./.esdoc.json`) and cop
 
 This is generated manually by the user, or github provides the section picker on the right of the Wiki.
 
-[Setup](https://github.com/devlinjunker/template.node.hapi/wiki/0-setup)   
+[Setup](https://github.com/devlinjunker/template.node.hapi/wiki/0-setup) - dependencies and how to install and start development    
 [Entry](https://github.com/devlinjunker/template.node.hapi/wiki/1-entry)  
-[Logging](https://github.com/devlinjunker/template.node.hapi/wiki/2-logging)  
-[Controllers](https://github.com/devlinjunker/template.node.hapi/wiki/3-controllers)  
-[Dataservices](https://github.com/devlinjunker/template.node.hapi/wiki/4-dataservices)  
-[Helpers](https://github.com/devlinjunker/template.node.hapi/wiki/5-helpers)  
-[GitHooks/Workflow](https://github.com/devlinjunker/template.node.hapi/wiki/6-scripts)  
-[Testing](https://github.com/devlinjunker/template.node.hapi/wiki/7-test)  
+[Logging](https://github.com/devlinjunker/template.node.hapi/wiki/2-logging) - Explains how logs works and how to add/view them as a developer     
+[Controllers](https://github.com/devlinjunker/template.node.hapi/wiki/3-controllers) - mappings from url endpoints to methods for handling requests   
+[Dataservices](https://github.com/devlinjunker/template.node.hapi/wiki/4-dataservices) - classes/methods that connect to external services or datastores   
+[Helpers](https://github.com/devlinjunker/template.node.hapi/wiki/5-helpers) - classes that are used frequently for interacting with other systems/tools  
+[GitHooks/Workflow](https://github.com/devlinjunker/template.node.hapi/wiki/6-scripts) - Notes about workflow enforcements  
+[Testing](https://github.com/devlinjunker/template.node.hapi/wiki/7-test) - files used to run the unit tests (eventually automated tests) . 
