@@ -5,3 +5,12 @@ Welcome to the Template Wiki. This is an example of how you can keep your wiki i
 ### Table of Contents
 
 This is generated manually by the user, or github provides the section picker on the right of the Wiki.
+
+[Setup](https://github.com/devlinjunker/template.node.hapi/wiki/0-setup) 
+[Entry](https://github.com/devlinjunker/template.node.hapi/wiki/1-entry)
+[Logging](https://github.com/devlinjunker/template.node.hapi/wiki/2-logging)
+[Controllers](https://github.com/devlinjunker/template.node.hapi/wiki/3-controllers)
+[Dataservices](https://github.com/devlinjunker/template.node.hapi/wiki/4-dataservices)
+[Helpers](https://github.com/devlinjunker/template.node.hapi/wiki/5-helpers)
+[GitHooks/Workflow](https://github.com/devlinjunker/template.node.hapi/wiki/6-scripts)
+[Testing](https://github.com/devlinjunker/template.node.hapi/wiki/7-test)
