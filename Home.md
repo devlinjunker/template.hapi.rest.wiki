@@ -8,7 +8,7 @@ This retrieves the following markdown files (defined in `./.esdoc.json`) and cop
 
 ### Table of Contents
 
-This is generated manually by the user, or github provides the section picker on the right of the Wiki.
+This is generated manually, or it can be deleted and github provides the page picker in the Wiki.
 
 [0 Setup](https://github.com/devlinjunker/template.node.hapi/wiki/0-setup) - dependencies and how to install and start development    
 [1 Application Entry Point](https://github.com/devlinjunker/template.node.hapi/wiki/1-entry)  
