@@ -16,7 +16,6 @@ Process:
 
 
 ## Github Actions
-
 We setup github actions on this project so we can enforce actions/checks and workflow processes on github.
 
 ### On Master PR
@@ -33,8 +32,7 @@ Whenever we merge a PR to master, we want to update the documentation based on t
 the commits. We run a git action to handle this as well:
  - Collect README files and update wiki
  - Fix/remove links in Wiki
- - **TODO:** Build documentation and generate commit
+ - Build documentation and generate commit
+
+## Notes/Ideas
  - **IDEA:** Version increase/changelog generation
-
-
-More to come...
